@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# Lockfiles alternativos (el repo usa uno; descomenta si aplica)
+# package-lock.json
+# yarn.lock
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Payload / tooling
+*.tsbuildinfo
+
+# Entorno y secretos (nunca subir; .env.example sí va al repo)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs y depuración
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Tests
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+.vitest/
+
+# Vercel / despliegue
+.vercel
+.turbo
+
+# Cachés y temporales
+.cache/
+.eslintcache
+*.pem
+
+# Archivos subidos (media local de Payload)
+media/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/*
+!.idea/runConfigurations
+.pnpm-store/
+.vscode/
+.cursor/
